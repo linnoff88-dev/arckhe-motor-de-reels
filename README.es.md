@@ -1,10 +1,10 @@
 # Reel no Ritmo en Antigravity
 
-[![Reel no Ritmo](guia/assets/banner-es.jpg)](https://inematds.github.io/motor-de-reels/guia/es/)
+[![Reel no Ritmo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motor-de-reels/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guía de uso **https://inematds.github.io/motor-de-reels/guia/es/**
+📖 Guía de uso **https://linnoff88-dev.github.io/arckhe-motor-de-reels/guia/es/**
 
 ## Qué es
 
@@ -17,7 +17,7 @@ también necesitas Antigravity, HyperFrames y Whisper.
 ## Empieza pidiéndoselo a la IA
 
 ```
-Descarga https://github.com/inematds/motor-de-reels, lee el README y el CUIDADOS.md, crea mi carpeta de reels
+Descarga https://github.com/linnoff88-dev/arckhe-motor-de-reels, lee el README y el CUIDADOS.md, crea mi carpeta de reels
 y dime qué falta instalar. No instales nada sin mi permiso.
 ```
 
@@ -43,7 +43,7 @@ Los scripts requieren Python 3 y FFmpeg (`ffmpeg`, `ffprobe`). No necesitan paqu
 Para montar los reels necesitas Antigravity, Node.js 22.19+, HyperFrames y Whisper.
 
 ```bash
-git clone https://github.com/inematds/motor-de-reels
+git clone https://github.com/linnoff88-dev/arckhe-motor-de-reels
 cd motor-de-reels
 python3 -m unittest discover -s tests -t .     # 12 pruebas
 python3 exemplos/gerar.py /tmp/exemplo-reels   # videos sintéticos para hacer pruebas
